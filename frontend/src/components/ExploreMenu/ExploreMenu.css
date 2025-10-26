@@ -1,0 +1,132 @@
+.explore-menu{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+}
+.explore-menu h2{
+  color: #262626;
+  font-weight: 500;
+}
+.explore-menu-text{
+  max-width: 60%;
+  color: black;
+}
+.explore-menu-list{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  text-align: center;
+  margin: 20px 0px;
+  overflow-x: scroll;
+}
+.explore-menu-list::-webkit-scrollbar{
+  display: none;
+}
+.explore-menu-list-item img{
+  width: 7.5vw;
+  min-width: 80px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+.explore-menu-list-item p{
+  margin-top: 10px;
+  color: black;
+  font-size: max(1.2vw,10px);
+  cursor: pointer;
+}
+hr{
+  margin: 10px 0px;
+  height: 2px;
+  background: #e2e2e2;
+  border: none;
+}
+ .explore-menu-list-item .active{
+  border: 4px solid #ff5722;
+  padding: 2px;
+}
+
+/* ---------------------- Extra Responsive Code for All Devices ---------------------- */
+
+/* Tablets (768px – 1024px) */
+@media (max-width: 1024px) {
+  .explore-menu-text{
+    max-width: 75%;
+    font-size: 15px;
+  }
+  .explore-menu-list{
+    gap: 25px;
+  }
+  .explore-menu-list-item img{
+    width: 9vw;
+  }
+  .explore-menu-list-item p{
+    font-size: max(1.6vw, 12px);
+  }
+}
+
+/* Mobile Devices (< 600px) */
+@media (max-width: 600px) {
+  .explore-menu{
+    gap: 15px;
+  }
+  .explore-menu h2{
+    font-size: 22px;
+  }
+  .explore-menu-text{
+    max-width: 95%;
+    font-size: 14px;
+  }
+  .explore-menu-list{
+    gap: 20px;
+    margin: 15px 0px;
+  }
+  .explore-menu-list-item img{
+    width: 18vw;
+    min-width: 65px;
+  }
+  .explore-menu-list-item p{
+    font-size: 12px;
+  }
+  hr{
+    margin: 8px 0px;
+  }
+}
+
+/* Very Small Mobile (< 400px) */
+@media (max-width: 400px) {
+  .explore-menu{
+    gap: 12px;
+  }
+  .explore-menu h2{
+    font-size: 20px;
+  }
+  .explore-menu-text{
+    max-width: 98%;
+    font-size: 13px;
+  }
+  .explore-menu-list-item img{
+    width: 20vw;
+    min-width: 55px;
+  }
+  .explore-menu-list-item p{
+    font-size: 11px;
+  }
+}
+
+/* Large Screens (1440px+) */
+@media (min-width: 1440px) {
+  .explore-menu-text{
+    max-width: 50%;
+    font-size: 17px;
+  }
+  .explore-menu-list-item img{
+    width: 6vw;
+    min-width: 100px;
+  }
+  .explore-menu-list-item p{
+    font-size: max(1.1vw, 14px);
+  }
+}
